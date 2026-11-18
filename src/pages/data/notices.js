@@ -8,7 +8,7 @@ const notices = [
   },
   {
     id: 2,
-    title: 'Sessional Exam',
+    title: 'Sessional Exam - Date has been declared ',
     category: 'Examination',
     date: '23 October 2026',
     description: 'your exam will be held as per the schedule. Be prepare for the exam.',
