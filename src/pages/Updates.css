@@ -10,6 +10,7 @@
   border-left: 4px solid #b85e3c;
   border-radius: 8px;
   background: #fff;
+  position:relative;
 }
 
 .updates-notice h2 {

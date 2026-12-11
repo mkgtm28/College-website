@@ -22,10 +22,15 @@ a {
   min-height: 86px;
   padding: 14px 7%;
   display: flex;
+  width: 100%;
   align-items: center;
   justify-content: space-between;
   gap: 28px;
   background: #fff;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
 }
 
 .brand {
@@ -275,8 +280,10 @@ nav a:hover,
   max-width: 900px;
   min-height: 60vh;
   margin: 0 auto;
-  padding: 64px 24px;
+  padding: 110px 24px 64px;
 }
+
+
 
 .content-page h1 {
   color: #174d43;
