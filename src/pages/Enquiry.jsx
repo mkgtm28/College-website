@@ -64,6 +64,7 @@ function Enquiry() {
             <option value="BBA">BBA</option>
             <option value="Polytechnic">Polytechnic</option>
             <option value="ITI">ITI</option>
+            <option valut='other'>More in future</option>
           </select>
         </label>
 
