@@ -12,6 +12,13 @@ const notices = [
     category: 'Examination',
     date: '23 October 2026',
     description: 'your exam will be held as per the schedule. Be prepare for the exam.',
+  },
+  {
+    id: 3,
+    title: 'PUT Examination ',
+    category: 'Examination',
+    date: '23 November 2026',
+    description: 'your exam will be held as per the schedule. Be prepare for the exam.',
   }
 ];
 
